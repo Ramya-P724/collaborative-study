@@ -1,120 +1,181 @@
-# Collaborative Study & Doubt-Solving Platform
+# 📚 Collaborative Study & Doubt-Solving Platform
 
-A Flutter-based collaborative learning application designed to help students learn together, ask academic questions, share answers, communicate, and study in real time.
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-Mobile%20Development-02569B?logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-Programming%20Language-0175C2?logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Supabase-Backend%20as%20a%20Service-3FCF8E?logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Status-In%20Development-orange" alt="Project Status" />
+</p>
 
-> **Project status:** Student project / ongoing development. Features shown in the screenshots are described below. Integrations that require additional configuration (such as AI provider credentials and WebRTC calling) must be configured separately.
+<p align="center">
+  <strong>Learn together. Share knowledge. Solve doubts.</strong>
+</p>
 
-## Screenshots
+---
 
-| Login | Home dashboard |
-|---|---|
-| ![Login](docs/screenshots/login.png) | ![Home](docs/screenshots/home.png) |
+## 🌟 About the Project
 
-| Academic doubts | AI Study Assistant |
-|---|---|
+**Collaborative Study & Doubt-Solving Platform** is a Flutter-based mobile application designed to make learning more interactive, accessible, and collaborative.
+
+The platform helps students connect with fellow learners, ask academic questions, share knowledge, participate in study groups, and collaborate through digital learning tools.
+
+It combines academic doubt-solving, communication, and collaborative learning into a single application.
+
+> 🎯 **Project Goal:** To create a digital learning environment where students can learn from each other, collaborate in real time, and make their academic journey easier.
+
+**Project status:** Student project / ongoing development.
+
+---
+
+## 📸 Application Screenshots
+
+Explore the different screens of the application.
+
+| Login | Home Dashboard |
+|:---:|:---:|
+| ![Login](docs/screenshots/login.png) | ![Home Dashboard](docs/screenshots/home.png) |
+
+| Academic Doubts | AI Study Assistant |
+|:---:|:---:|
 | ![Academic Doubts](docs/screenshots/academic_doubts.png) | ![AI Study Assistant](docs/screenshots/ai_study_assistant.png) |
 
-| Collaborative whiteboard | Messages |
-|---|---|
+| Collaborative Whiteboard | Messages |
+|:---:|:---:|
 | ![Whiteboard](docs/screenshots/whiteboard.png) | ![Messages](docs/screenshots/messages.png) |
 
-|
+---
 
-## Main features
+## ✨ Main Features
 
-### 1. Authentication
-- Student registration and login.
-- Supabase Authentication can manage user sessions.
-- A student profile can be linked to the authenticated Supabase user.
+### 🔐 Authentication
+- Student registration and login
+- Supabase Authentication for user sessions
+- Student profiles linked to authenticated users
 
-### 2. Home dashboard
-- Central entry point to the learning features.
-- Quick access to Academic Doubts, Study Groups, AI Study Assistant, Whiteboard, Messages, Notifications, and Profile.
+### 🏠 Home Dashboard
+- Centralized access to learning features
+- Quick navigation to doubts, study groups, messages, and other sections
+- Organized learning experience
 
-### 3. Academic doubts and answers
-- Students can post a question with a subject/category and description.
-- Other students can view questions and contribute answers.
-- Answers can be associated with the question and the student who posted them.
+### ❓ Academic Doubts & Answers
+- Post academic questions with subject or category
+- View questions posted by other students
+- Share answers and explanations
+- Connect answers with their respective questions and users
 
-### 4. Study groups
-- Students can discover or create study groups.
-- Group membership can be stored in the database.
-- Group-specific discussions or collaboration can be added using the group membership model.
+### 👥 Study Groups
+- Create or discover study groups
+- Support group membership
+- Enable students to learn and collaborate together
 
-### 5. AI Study Assistant
-- Provides an AI-powered learning interface for asking academic questions and receiving explanations.
-- Keep AI provider credentials on a secure server or edge function. Do not put a secret AI API key in the Flutter app or commit it to GitHub.
+### 🤖 AI Study Assistant
+- AI-powered interface for academic questions
+- Get explanations and learning assistance
+- Designed to support students during their studies
 
-### 6. Collaborative whiteboard
-- Students can create and open whiteboards.
-- Whiteboard content can be stored and retrieved from Supabase.
-- Supabase Realtime can be used to broadcast or subscribe to changes, depending on the implementation.
-- The database SQL in `supabase/schema.sql` includes whiteboard and item tables as a suggested relational structure. If the current app stores drawing data as JSON in a different table, adapt the SQL rather than creating duplicate storage.
+AI provider credentials and backend integration must be configured separately.
 
-### 7. Messages and chat
-- Students can search for or select other students and open a conversation.
-- Messages can be stored with sender and recipient IDs.
-- Supabase Realtime can provide new-message updates when configured.
+### 🖊️ Collaborative Whiteboard
+- Create and open digital whiteboards
+- Draw and organize ideas visually
+- Store and retrieve whiteboard content using Supabase
+- Support real-time collaboration when configured
 
-### 8. Audio and video calls
-- The interface includes audio/video call controls.
-- Actual live media usually requires WebRTC (or a calling SDK) for audio/video transport.
-- Supabase Realtime may be used for call signaling, such as exchanging session descriptions and ICE candidates; it does not itself transport the audio/video stream.
-- Configure camera/microphone permissions and a TURN server or calling provider as required by your implementation.
+### 💬 Messaging
+- Select students and open conversations
+- Send and store messages
+- Support real-time message updates through Supabase Realtime when configured
 
-### 9. Profile and notifications
-- Students can view profile information.
-- Notifications can be stored for events such as new answers, messages, group invitations, or call requests.
+### 📞 Audio & Video Calls
+- Audio and video call interface
+- WebRTC or a calling SDK can provide live media transport
+- Supabase Realtime can be used for call signaling
 
-## Technology stack
+Actual calling functionality requires appropriate media transport, signaling, permissions, and network configuration.
+
+### 👤 Profiles & Notifications
+- View student profile information
+- Support notifications for messages, answers, invitations, and other events
+
+---
+
+## 🛠️ Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Flutter | Cross-platform mobile UI |
+| Flutter | Cross-platform mobile application |
 | Dart | Application programming language |
 | Supabase Auth | User authentication |
-| Supabase PostgreSQL | Structured application data |
-| Supabase Realtime | Live updates / collaboration signaling |
-| Supabase Storage | Optional profile pictures and uploaded attachments |
-| WebRTC or a calling SDK | Audio/video media transport, if used |
-| AI provider + secure backend | AI Study Assistant, if configured |
+| Supabase PostgreSQL | Database and structured application data |
+| Supabase Realtime | Live updates and collaboration signaling |
+| Supabase Storage | Profile images and file attachments |
+| WebRTC / Calling SDK | Audio and video media transport, if implemented |
+| AI Provider + Secure Backend | AI Study Assistant, if configured |
 
-## Architecture overview
+---
+
+## 🏗️ Application Architecture
+
+The application uses Flutter for the mobile interface and Supabase for backend services.
 
 ```text
-Flutter application
-  ├── Authentication ─────────────── Supabase Auth
-  ├── Student profiles ──────────── PostgreSQL
-  ├── Doubts and answers ────────── PostgreSQL
-  ├── Study groups ──────────────── PostgreSQL
-  ├── Messages ──────────────────── PostgreSQL + Realtime
-  ├── Whiteboards ───────────────── PostgreSQL / Realtime
-  ├── Notifications ──────────────── PostgreSQL
-  ├── Audio/video calls ──────────── WebRTC/SDK + signaling
-  └── AI Study Assistant ────────── Secure backend / Edge Function
+              ┌──────────────────────────┐
+              │   Flutter Application   │
+              └────────────┬─────────────┘
+                           │
+          ┌────────────────┼─────────────────┐
+          │                │                 │
+          ▼                ▼                 ▼
+   Supabase Auth      PostgreSQL       Supabase
+   Authentication     Database         Realtime
+          │                │                 │
+          ▼                ▼                 ▼
+      Students        App Data        Live Updates
+                      ├── Doubts
+                      ├── Answers
+                      ├── Groups
+                      ├── Messages
+                      ├── Whiteboards
+                      └── Notifications
+
+          ┌────────────────────────────────┐
+          │ Additional Integrations       │
+          ├── AI Provider + Secure Backend│
+          └── WebRTC / Calling SDK        │
+          └────────────────────────────────┘
 ```
 
-## Getting started
+---
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally.
 
 ### Prerequisites
-- Flutter SDK (use a version compatible with your project)
-- Dart SDK (bundled with Flutter)
-- Android Studio or VS Code with Flutter extensions
-- A Supabase project
-- Git
 
-### 1. Clone the repository
+Make sure you have installed:
+
+- [Flutter SDK](https://docs.flutter.dev/get-started/install)
+- [Dart SDK](https://dart.dev/get-dart)
+- [Android Studio](https://developer.android.com/studio) or VS Code
+- Git
+- A Supabase project
+
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/collaborative-study.git
+git clone https://github.com/Ramya-P724/collaborative-study.git
+```
+
+Navigate to the project directory:
+
+```bash
 cd collaborative-study
 ```
 
-Replace `YOUR_USERNAME` and the repository name with your actual GitHub details.
+### 2. Install Dependencies
 
-### 2. Install Flutter dependencies
-
-Run this from the directory containing `pubspec.yaml`:
+Run the following command from the directory containing `pubspec.yaml`:
 
 ```bash
 flutter pub get
@@ -123,79 +184,92 @@ flutter pub get
 ### 3. Configure Supabase
 
 1. Create or open your Supabase project.
-2. Find the project URL and publishable/anon key in the Supabase project settings.
-3. Configure the values in your app using your project's existing configuration method.
-4. Review `supabase/schema.sql` and compare it with the tables already in your project.
-5. If the schema is suitable, run it in the Supabase SQL Editor.
+2. Find your project URL and publishable/anon key in the Supabase project settings.
+3. Configure these values using the configuration method already used by your application.
+4. Review the SQL file in `supabase/schema.sql`.
+5. Compare the suggested schema with your existing database tables before running it.
 
-**Never commit a Supabase `service_role` key, database password, private AI key, or other server secret.** The publishable/anon key is designed for client use only when Row Level Security (RLS) and policies are correctly enabled.
+**Security reminder:** Never commit a Supabase `service_role` key, database password, or private AI API key.
 
-### 4. Run the app
+The Supabase publishable/anon key is intended for client-side use when Row Level Security (RLS) and appropriate policies are enabled.
+
+### 4. Run the Application
 
 ```bash
 flutter run
 ```
 
-Choose an available Android emulator or connected device.
+Select an available Android emulator or connect your Android device.
 
-## Supabase database
+---
 
-The suggested SQL is in:
+## 🗄️ Supabase Database
 
-[`supabase/schema.sql`](supabase/schema.sql)
+The repository includes a suggested database schema:
 
-It provides example tables for:
-- `profiles`
-- `doubts`
-- `doubt_answers`
-- `study_groups`
-- `study_group_members`
-- `conversations`
-- `conversation_members`
-- `messages`
-- `whiteboards`
-- `whiteboard_items`
-- `call_sessions`
-- `call_signals`
-- `notifications`
+📄 [`supabase/schema.sql`](supabase/schema.sql)
 
-The script also includes:
-- A profile-creation trigger for new Supabase Auth users.
-- Row Level Security (RLS) policies.
-- Realtime publication setup for selected tables (safe to review and adjust).
+The starter schema provides examples for:
 
-**Schema note:** This is a starter schema, not a database export from your live project. If your Flutter code uses different table or column names, update the SQL or app queries to match. Run it in a development Supabase project first.
+- Profiles
+- Academic doubts
+- Doubt answers
+- Study groups
+- Group memberships
+- Conversations
+- Conversation members
+- Messages
+- Whiteboards
+- Whiteboard items
+- Call sessions
+- Call signals
+- Notifications
 
-## Suggested Supabase Storage buckets
+The SQL also includes example Row Level Security policies and a profile-creation trigger.
 
-Create these buckets in Supabase Storage if your app uploads these files:
+> **Important:** This is a suggested starter schema, not an export of the live database. Review and adapt the SQL to match the table names and structure used by your Flutter application. Test it in a development project before applying it to a production database.
 
-| Bucket | Suggested use | Access recommendation |
-|---|---|---|
-| `avatars` | Profile photos | Public read only if profile images are intended to be public; otherwise private |
-| `doubt-attachments` | Images/documents attached to doubts | Private, with access policies |
-| `whiteboard-assets` | Images or files added to whiteboards | Private, with access policies |
+---
 
-Do not store passwords or private secrets in Storage.
+## 🗂️ Suggested Storage Buckets
 
-## Suggested repository structure
+If your application supports file uploads, consider these Supabase Storage buckets:
+
+| Bucket | Purpose |
+|---|---|
+| `avatars` | Student profile pictures |
+| `doubt-attachments` | Images or documents attached to questions |
+| `whiteboard-assets` | Images and files used in whiteboards |
+
+Use appropriate access policies. Keep private student files in private buckets.
+
+---
+
+## 📁 Project Structure
+
+A typical Flutter project structure may look like this:
 
 ```text
 collaborative-study/
+│
 ├── android/
-├── ios/                       # Include if generated/maintained for your app
+├── ios/
 ├── lib/
 │   ├── main.dart
 │   ├── screens/
 │   ├── widgets/
 │   ├── services/
 │   └── models/
+│
 ├── assets/
 ├── test/
+│
 ├── docs/
 │   └── screenshots/
+│
 ├── supabase/
 │   └── schema.sql
+│
 ├── .env.example
 ├── .gitignore
 ├── pubspec.yaml
@@ -203,55 +277,62 @@ collaborative-study/
 └── README.md
 ```
 
-Your actual folders may be different. Keep your existing project structure and update this outline to match it.
+Your actual folder structure may differ. Keep your existing project structure and update this outline as needed.
 
-## What to commit to GitHub
+---
 
-### Include
-- Flutter source code (`lib/`)
+## 🔒 Security & Repository Guidelines
+
+### Files to Include
+
+- Flutter source code
 - `pubspec.yaml`
-- `pubspec.lock` for an application
-- Required assets that you own or are permitted to distribute
-- Tests (`test/`)
-- Supabase SQL/migrations without secrets
+- `pubspec.lock`
+- Required application assets
+- Tests
+- Supabase SQL or migrations without secrets
 - README and screenshots
 - `.gitignore`
-- `.env.example` containing placeholder values only
+- `.env.example` with placeholder values only
 
-### Do not commit
-- `.env` or files containing real secrets
-- Supabase `service_role` key
-- Database passwords or private AI API keys
-- `build/`, `.dart_tool/`, temporary files
-- IDE-local settings that are personal or machine-specific
-- Signing keys, keystores, certificates, or passwords
-- Personal student data, real chat exports, or private uploaded files
+### Files to Keep Private
 
-## Git commands to publish
+- `.env` files containing real secrets
+- Supabase `service_role` keys
+- Database passwords
+- Private AI API keys
+- Signing keys and keystores
+- Personal student information
+- Private chat exports
+- Temporary build files
 
-Run these commands from your Flutter project root (the folder containing `pubspec.yaml`):
+---
 
-```bash
-git init
-git add .
-git status
-git commit -m "Initial commit: Collaborative Study app"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/collaborative-study.git
-git push -u origin main
-```
+## 🔮 Future Improvements
 
-Before `git add .`, make sure `.gitignore` is present and check `git status` for secret files.
+Some possible improvements for future development:
 
-## Future improvements
-- Add automated tests for authentication, doubts, messaging, and whiteboard behavior.
-- Add pagination and search indexes for large doubt/message lists.
-- Add push notifications.
-- Add moderation/reporting for user-generated content.
-- Add rate limits and server-side validation for AI requests.
-- Add call lifecycle handling and TURN configuration for reliable WebRTC connectivity.
-- Add database migrations for each schema change.
+- Automated tests for authentication and core features
+- Improved search and pagination for doubts and messages
+- Push notifications
+- User reporting and content moderation
+- Server-side validation and rate limits for AI requests
+- Reliable WebRTC calling with TURN configuration
+- Database migrations and versioned schema updates
+- Improved performance and user experience
 
-## License
+---
 
-Choose a license before publishing if you want others to reuse the project. Do not add a license you do not intend to grant.
+## 👨‍💻 Developer
+
+**Developed as a student project using Flutter, Dart, and Supabase.**
+
+This project focuses on applying mobile application development, backend integration, database management, and collaborative learning concepts in a practical application.
+
+---
+
+## 📄 License
+
+A license has not yet been selected.
+
+Choose an appropriate license before allowing others to reuse or distribute the project.
