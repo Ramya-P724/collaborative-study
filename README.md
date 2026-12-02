@@ -12,7 +12,7 @@ A Flutter-based collaborative learning application designed to help students lea
 
 | Academic doubts | AI Study Assistant |
 |---|---|
-| ![Academic Doubts](docs/screenshots/academic-doubts.png) | ![AI Study Assistant](docs/screenshots/ai-study-assistant.png) |
+| ![Academic Doubts](docs/screenshots/academic_doubts.png) | ![AI Study Assistant](docs/screenshots/ai_study_assistant.png) |
 
 | Collaborative whiteboard | Messages |
 |---|---|
