@@ -18,9 +18,7 @@ A Flutter-based collaborative learning application designed to help students lea
 |---|---|
 | ![Whiteboard](docs/screenshots/whiteboard.png) | ![Messages](docs/screenshots/messages.png) |
 
-| Chat and call controls | Profile |
-|---|---|
-| ![Chat and call controls](docs/screenshots/chat-call-controls.png) | ![Profile](docs/screenshots/profile.png) |
+|
 
 ## Main features
 
